@@ -1,0 +1,1 @@
+iPhoneMall One-Page Checkout redesign. Upload index.html with your existing assets folder. The old Customer / Delivery / Final Paymate step bar has been removed. Checkout is now one clean page with contact, delivery, order summary, Paymate confirmation and WhatsApp handoff.
